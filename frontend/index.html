@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Finance Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- 🔐 Login Card -->
+    <div class="card">
+        <h2>🔐 Login</h2>
+        <input id="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- 📊 Dashboard Card -->
+    <div class="card">
+        <h2>📊 Dashboard</h2>
+        <button class="load-btn" onclick="loadDashboard()">Load Dashboard</button>
+
+        <div id="dashboard" class="dashboard-box">
+            <p>No data loaded yet</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

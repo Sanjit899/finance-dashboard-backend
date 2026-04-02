@@ -1,0 +1,1 @@
+ROLES = ["viewer", "analyst", "admin"]

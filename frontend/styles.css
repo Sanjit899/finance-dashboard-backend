@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Dashboard Button */
+.load-btn {
+    background: #2196F3;
+}
+
+.load-btn:hover {
+    background: #1976D2;
+}
+
+/* Dashboard Box */
+.dashboard-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9fafc;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Dashboard Data */
+.dashboard-box p {
+    margin: 8px 0;
+    font-size: 16px;
+}
